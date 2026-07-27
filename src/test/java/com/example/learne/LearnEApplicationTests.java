@@ -1,0 +1,13 @@
+package com.example.learne;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class LearnEApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
